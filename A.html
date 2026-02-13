@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love Sankalpani ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .heart-decoration {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            height: 150px;
+            background: repeating-linear-gradient(
+                45deg,
+                #ff6b6b,
+                #ff6b6b 20px,
+                #ff8787 20px,
+                #ff8787 40px
+            );
+            transform: rotate(-2deg);
+            z-index: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            color: #d63031;
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .photo-frame {
+            width: 250px;
+            height: 250px;
+            margin: 20px auto;
+            border-radius: 50%;
+            border: 5px solid #ff6b6b;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .message {
+            background: rgba(255, 107, 107, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 2px solid #ff6b6b;
+        }
+
+        .message p {
+            color: #2d3436;
+            font-size: 1.3em;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .signature {
+            font-size: 1.5em;
+            color: #d63031;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        .floating-hearts {
+            position: relative;
+            height: 100px;
+            margin: 20px 0;
+        }
+
+        .heart {
+            position: absolute;
+            color: #ff6b6b;
+            font-size: 20px;
+            opacity: 0.6;
+            animation: float 3s infinite;
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 30%; animation-delay: 0.5s; }
+        .heart:nth-child(3) { left: 50%; animation-delay: 1s; }
+        .heart:nth-child(4) { left: 70%; animation-delay: 1.5s; }
+        .heart:nth-child(5) { left: 90%; animation-delay: 2s; }
+
+        @keyframes float {
+            0% { bottom: 0; opacity: 0.6; }
+            50% { bottom: 50px; opacity: 1; }
+            100% { bottom: 0; opacity: 0.6; }
+        }
+
+        .countdown {
+            background: #ff6b6b;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-size: 1.3em;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .surprise-btn {
+            margin: 20px 0;
+            padding: 15px 30px;
+            background: #d63031;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(214, 48, 49, 0.3);
+        }
+
+        .surprise-btn:hover {
+            background: #ff6b6b;
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.4);
+        }
+
+        .secret-message {
+            display: none;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            font-size: 1.4em;
+            color: #d63031;
+            border: 3px dashed #ff6b6b;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .date {
+            color: #636e72;
+            font-size: 1.2em;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .photo-frame {
+                width: 200px;
+                height: 200px;
+            }
+            
+            .message p {
+                font-size: 1.1em;
+            }
+            
+            .countdown {
+                font-size: 1.1em;
+            }
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart-decoration"></div>
+        
+        <div class="content">
+            <h1>Happy Valentine's Day! ❤️</h1>
+            
+            <!-- Photo Frame - Save your photo as "us.jpeg" in the same folder -->
+            <div class="photo-frame">
+                <img src="us.jpeg" alt="Sankalpani and Naduka" id="couplePhoto">
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="countdown" id="countdown"></div>
+
+            <!-- Floating Hearts Animation -->
+            <div class="floating-hearts">
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+                <span class="heart">❤️</span>
+            </div>
+
+            <!-- Main Message -->
+            <div class="message">
+                <p>My Dearest Sankalpani Ranga,</p>
+                <p>Every moment with you is like a beautiful dream come true. You make my world brighter just by being in it.</p>
+                <p>On this Valentine's Day, I want you to know that my love for you grows stronger with each passing day. You're not just my girlfriend, you're my best friend, my confidant, and my greatest love.</p>
+                <p>Thank you for all the beautiful memories we've created together. I can't wait to make many more with you.</p>
+                <div class="signature">
+                    Forever yours,<br>
+                    Naduka Hasaral 💝
+                </div>
+            </div>
+
+            <!-- Surprise Button and Secret Message -->
+            <button class="surprise-btn" onclick="showSecret()">💝 Click for a Surprise! 💝</button>
+            
+            <div class="secret-message" id="secretMessage">
+                💕 You're the most amazing person in my life!<br>
+                Every day with you is Valentine's Day!<br>
+                I love you more than anything! 💕
+            </div>
+
+            <div class="date">
+                February 14, 2026
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Countdown Timer Function
+        function updateCountdown() {
+            const valentineDay = new Date('February 14, 2026 00:00:00').getTime();
+            const now = new Date().getTime();
+            const difference = valentineDay - now;
+            
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+                
+                document.getElementById('countdown').innerHTML = 
+                    `❤️ ${days} days, ${hours} hours, ${minutes} minutes, ${seconds} seconds until Valentine's Day! ❤️`;
+            } else {
+                document.getElementById('countdown').innerHTML = "Happy Valentine's Day! ❤️";
+            }
+        }
+        
+        // Update countdown every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Secret Message Function
+        function showSecret() {
+            const secretMessage = document.getElementById('secretMessage');
+            if (secretMessage.style.display === 'none' || secretMessage.style.display === '') {
+                secretMessage.style.display = 'block';
+                // Create celebration effect
+                createFallingHearts();
+            } else {
+                secretMessage.style.display = 'none';
+            }
+        }
+
+        // Create falling hearts for celebration
+        function createFallingHearts() {
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '❤️';
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = '-20px';
+                    heart.style.fontSize = (Math.random() * 30 + 20) + 'px';
+                    heart.style.opacity = Math.random() * 0.5 + 0.3;
+                    heart.style.animation = `fall ${Math.random() * 3 + 2}s linear`;
+                    heart.style.pointerEvents = 'none';
+                    heart.style.zIndex = '1000';
+                    
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 5000);
+                }, i * 100);
+            }
+        }
+
+        // Photo click effect
+        document.addEventListener('DOMContentLoaded', function() {
+            const photo = document.getElementById('couplePhoto');
+            if (photo) {
+                photo.addEventListener('click', function() {
+                    alert('I love you Sankalpani! ❤️');
+                    createFallingHearts();
+                });
+            }
+
+            // Auto-create falling hearts occasionally
+            setInterval(createFallingHearts, 10000);
+        });
+
+        // Handle image error - shows placeholder if photo not found
+        document.getElementById('couplePhoto').onerror = function() {
+            this.src = 'https://via.placeholder.com/250x250/ff6b6b/ffffff?text=Sankalpani+%26+Naduka+❤️';
+        };
+    </script>
+</body>
+</html>
